@@ -1,5 +1,5 @@
 # 📍 GridPoint
-https://github.com/spdoshi23/ThinkStack 
+https://gridpoint-warehouse.streamlit.app/
 
 ### Warehouse Location Optimization Platform
 
